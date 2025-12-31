@@ -1,0 +1,44 @@
+/* Responsive For Mobile Device */
+@media screen and (max-width:576px){
+    
+    .navbar, .nav-links, .teams,.features{
+       flex-direction: column;
+    }
+    .teams-img-container,.facts-container,.sponsor-companis{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .facts-container,.sponsor-companis{
+        justify-items: center;
+        gap:24px;
+    }
+    .our-features{
+        margin-left: 20px;
+    }
+    #experience-badge{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+    footer{
+        padding: 20px 0;
+    }
+}
+
+/* Medium Size Device Responsive Css */
+
+@media screen and (min-width:576px) and (max-width:992px) {
+    .teams,.features{
+        flex-direction: column;
+    }
+     #experience-badge{
+        margin-top: 20px;
+        margin-left: 20px;
+    }
+     .our-features{
+        margin-left: 50px auto;
+    }
+    .sponsor-companis,.facts-container{
+        grid-template-columns: repeat(3,1fr);
+        gap: 50px;
+        justify-items: center;
+    }
+}
